@@ -10,6 +10,7 @@ import { notFound } from "./common/middleware/notFound.js";
 import { requestId } from "./common/middleware/requestId.js";
 import { env } from "./config/env.js";
 import { logger } from "./config/logger.js";
+import { mapRouter } from "./modules/map/map.routes.js";
 
 export const app = express();
 
@@ -82,5 +83,6 @@ app.get("/api/v1/health", (_req, res) => {
     database: { status: database },
   });
 });
+app.use("/api/v1/map", mapRouter);
 app.use(notFound); 
 app.use(errorHandler);

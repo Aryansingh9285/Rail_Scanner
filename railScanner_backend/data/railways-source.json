@@ -1,0 +1,12 @@
+{
+  "repository": "datameet/railways",
+  "commit": "e0c538a1e41ae5eace454d2818902e1065608e16",
+  "committedAt": "2016-08-08T07:20:00Z",
+  "license": "CC0-1.0",
+  "refreshedAt": "2026-12-25T16:57:40.535Z",
+  "counts": {
+    "stations": 8990,
+    "trains": 5208,
+    "schedules": 417080
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "repository": "prasenjit-27/Indian-Railway-Data",
+  "commit": "1dc0ddbc6a06b09ef69d4825ff3127c1f29640fa",
+  "committedAt": "2026-08-30T03:30:15Z",
+  "license": "MIT",
+  "refreshedAt": "2026-12-25T17:29:04.403Z",
+  "counts": {
+    "trains": 5208,
+    "schedules": 416637,
+    "preservedDataMeetLineGeometries": 5208
+  },
+  "quality": {
+    "trainsWithRouteEndpointMismatch": 692,
+    "routesWithZeroDistanceAtEveryStop": 5208,
+    "stopsWithNoArrivalOrDeparture": 22508,
+    "sourceFreshness": "Unverified; repository commit date is not a timetable effective date.",
+    "preservedLineGeometryFreshness": "Line geometries retained from the existing DataMeet-derived train file."
+  }
+}

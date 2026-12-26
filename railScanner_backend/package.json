@@ -6,7 +6,13 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
-    "test": "vitest run tests"
+    "test": "vitest run tests",
+    "seed:stations": "tsx scripts/seed-stations.ts",
+    "seed:trains": "tsx scripts/seed-trains.ts",
+    "check:data": "tsx scripts/check-data.ts",
+    "build:lines": "tsx scripts/build-lines.ts",
+    "data:update": "tsx scripts/update-rail-data.ts",
+    "trains:update": "tsx scripts/update-train-data.ts"
   },
   "author": "Aryan",
   "license": "ISC",

@@ -4,3 +4,8 @@ node_modules/
 !.env.example
 dist/
 build/
+
+# Large generated rail data (recreate with npm run data:update / trains:update / build:lines)
+# railScanner_backend/data/*.json
+# !railScanner_backend/data/*-source.json
+# railScanner_backend/data/lines.geojson
