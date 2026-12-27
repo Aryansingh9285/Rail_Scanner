@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [77.209, 28.614] }, "properties": { "code": "NDL", "name": "New Delhi", "status": "on-time", "lines": ["Rajdhani", "Shatabdi", "Express"], "trains": 7, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [75.787, 26.912] }, "properties": { "code": "JAI", "name": "Jaipur", "status": "on-time", "lines": ["Rajdhani", "Express"], "trains": 4, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [72.571, 23.022] }, "properties": { "code": "AHM", "name": "Ahmedabad", "status": "delayed", "lines": ["Vande Bharat", "Express"], "trains": 5, "delayMinutes": 8 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [72.832, 21.17] }, "properties": { "code": "SRT", "name": "Surat", "status": "on-time", "lines": ["Rajdhani", "Passenger"], "trains": 3, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [72.878, 19.076] }, "properties": { "code": "MUM", "name": "Mumbai Central", "status": "on-time", "lines": ["Rajdhani", "Suburban", "Express"], "trains": 8, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [77.412, 23.259] }, "properties": { "code": "BPL", "name": "Bhopal", "status": "delayed", "lines": ["Shatabdi", "Express"], "trains": 5, "delayMinutes": 12 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [79.088, 21.146] }, "properties": { "code": "NGP", "name": "Nagpur", "status": "on-time", "lines": ["Rajdhani", "Express", "Parcel"], "trains": 4, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [78.486, 17.385] }, "properties": { "code": "HYD", "name": "Hyderabad", "status": "on-time", "lines": ["Vande Bharat", "Express"], "trains": 6, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [77.594, 12.972] }, "properties": { "code": "BLR", "name": "Bengaluru", "status": "on-time", "lines": ["Vande Bharat", "Shatabdi", "Suburban"], "trains": 5, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [80.271, 13.082] }, "properties": { "code": "MAS", "name": "Chennai Central", "status": "delayed", "lines": ["Vande Bharat", "Express"], "trains": 6, "delayMinutes": 6 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [88.364, 22.573] }, "properties": { "code": "KOL", "name": "Kolkata", "status": "on-time", "lines": ["Rajdhani", "Express"], "trains": 7, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [80.946, 26.846] }, "properties": { "code": "LKO", "name": "Lucknow", "status": "on-time", "lines": ["Rajdhani", "Shatabdi", "Express"], "trains": 5, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [85.137, 25.594] }, "properties": { "code": "PTN", "name": "Patna", "status": "delayed", "lines": ["Rajdhani", "Passenger"], "trains": 4, "delayMinutes": 15 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [78.008, 27.176] }, "properties": { "code": "AGR", "name": "Agra Cantt", "status": "on-time", "lines": ["Shatabdi", "Express"], "trains": 3, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [73.856, 18.52] }, "properties": { "code": "PUN", "name": "Pune Junction", "status": "on-time", "lines": ["Vande Bharat", "Express", "Suburban"], "trains": 4, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [82.974, 25.317] }, "properties": { "code": "VNS", "name": "Varanasi", "status": "service", "lines": ["Rajdhani", "Passenger"], "trains": 2, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [80.331, 26.449] }, "properties": { "code": "KNP", "name": "Kanpur Central", "status": "on-time", "lines": ["Shatabdi", "Express"], "trains": 4, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [75.857, 22.719] }, "properties": { "code": "IDR", "name": "Indore", "status": "on-time", "lines": ["Vande Bharat", "Passenger"], "trains": 3, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [80.648, 16.506] }, "properties": { "code": "VJW", "name": "Vijayawada", "status": "on-time", "lines": ["Express", "Passenger"], "trains": 4, "delayMinutes": 0 } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [85.309, 23.344] }, "properties": { "code": "RNC", "name": "Ranchi", "status": "service", "lines": ["Express", "Parcel"], "trains": 2, "delayMinutes": 0 } }
+  ]
+}
